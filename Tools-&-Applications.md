@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="https://github.com/BryceStandley/TNAH/resources/readme/logo/logo.png" alt="TNAH-Logo" width="200" height="90"/>
+    <img src="https://github.com/BryceStandley/TNAH/blob/master/resources/readme/logo/logo.png" alt="TNAH-Logo" width="200" height="90"/>
 </p>
 
 <p align="center">
