@@ -16,7 +16,7 @@
 
 #
 
-<h1 align="center"> Build </h1>
+<h1 align="center">Build</h1>
 
 <p align="center">
     <a href="#windows">Windows</a> •
