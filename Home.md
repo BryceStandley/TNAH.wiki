@@ -16,9 +16,9 @@
 
 #
 
-# Wiki
+<h1 align="center">Wiki</h1>
 
-Welcome to the TNAH Wiki! Here you'll find all sorts of information, examples and much more!
+Welcome to the TNAH wiki! Here you'll find all sorts of information, examples, tools and much more!
 
 ## Contents
 
