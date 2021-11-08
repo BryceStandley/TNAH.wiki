@@ -22,6 +22,6 @@ Welcome to the TNAH wiki! Here you'll find all sorts of information, examples, t
 
 ## Contents
 
-- [Build](../Build)
-- [Examples & Usage](../Examples-&-Usage)
-- [Tools](../Tools)
+- [Build](../wiki/Build)
+- [Examples & Usage](../wiki/Examples-&-Usage)
+- [Tools](../wiki/Tools)
